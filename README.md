@@ -1,155 +1,40 @@
-<div align="center">
-
-<img src="./assets/branding/terminal-header.svg" width="500" alt="Terminal header - saransh@github">
-
-### `saransh@github:~$ whoami`
-
-**Saransh Nimje** · B.Tech CSE (IoT & Cyber Security) · Developer & AI/ML Builder
-
-I like turning ideas into practical software — especially around **AI agents, local AI, full-stack systems, cybersecurity, and Linux**.
-
-[GitHub](https://github.com/saranshnimje) · [LinkedIn](https://www.linkedin.com/in/saranshnimje/) · [Portfolio](https://saranshnimje.github.io)
-
-</div>
-
-<br>
-
-<table>
-<tr>
-<td valign="top" width="50%">
-<img src="./assets/ascii/portrait.svg?v=3" width="100%" alt="ASCII portrait of Saransh Nimje">
-</td>
-<td valign="top" width="50%">
-<img src="./assets/cards/whoami.svg" width="100%" alt="Whoami information card">
-</td>
-</tr>
-</table>
-
-<br>
+<!-- Saransh Nimje — GitHub Profile README -->
 
 <div align="center">
 
-### `saransh@github:~$ cat stack.json`
+<img src="assets/hero.svg?v=1" alt="Saransh Nimje — Hello World. AI/ML Developer, Software Developer, Full-Stack Developer, Cybersecurity Enthusiast." width="100%" />
+
+<img src="assets/about-life.svg?v=1" alt="About Saransh: capabilities in agentic AI, RAG, full-stack web, computer vision, and cybersecurity fundamentals. Interests: exploring new technologies, building projects, and continuous learning." width="100%" />
+
+<img src="assets/stack.svg?v=1" alt="Tech stack: C, C++, Python, Java, JavaScript, TypeScript, SQL, React, Next.js, FastAPI, Tailwind CSS, OpenCV, PostgreSQL, SQLite, Prisma, Docker, Git, GitHub, AI/LLMs, RAG." width="100%" />
+
+<img src="assets/id-dashboard.svg?v=1" alt="Identity dashboard: Saransh Nimje, B.Tech CSE (IoT & Cyber Security) student at Baderia Global Institute of Engineering and Management, Jabalpur, Madhya Pradesh, India. Featured projects: Sovereign-AI, classmind-ai, CareerPilot-AI." width="100%" />
+
+<img src="assets/connect.svg?v=1" alt="Connect with Saransh Nimje on GitHub, LinkedIn, Portfolio, and Email." width="100%" />
 
 </div>
 
-<div align="center">
-<img src="./assets/cards/stack.svg" width="700" alt="Technology stack">
-</div>
+## Featured Projects
 
-<br>
+| Project | What it is | Stack highlights | Link |
+|---|---|---|---|
+| **Sovereign AI Workbench** | Agentic AI workbench with multi-provider LLM routing, RAG, human-in-the-loop approvals, and local LLM support. | Python, AI/LLMs, RAG | [saranshnimje/Sovereign-AI](https://github.com/saranshnimje/Sovereign-AI) |
+| **ClassMind AI** | Classroom analysis prototype for anonymous attendance estimation, engagement insights, and evidence-linked teaching suggestions. No face recognition. | Python, OpenCV, AI | [saranshnimje/classmind-ai](https://github.com/saranshnimje/classmind-ai) |
+| **CareerPilot AI** | AI-powered career development platform for students with career planning and onboarding features. | TypeScript, AI, Web | [saranshnimje/CareerPilot-AI](https://github.com/saranshnimje/CareerPilot-AI) |
 
-<div align="center">
+## Connect
 
-### `saransh@github:~$ ls ./projects`
+- GitHub: [github.com/saranshnimje](https://github.com/saranshnimje)
+- LinkedIn: [linkedin.com/in/saranshnimje](https://linkedin.com/in/saranshnimje)
+- Portfolio: [saranshnimje.github.io](https://saranshnimje.github.io)
+- Email: [saranshnimje19@gmail.com](mailto:saranshnimje19@gmail.com)
 
-</div>
+<details>
+<summary><strong>Asset notes & licenses</strong></summary>
 
-<div align="center">
+- Portrait and pointing images (`assets` embeds) are the user's provided images, preserved with original alpha/transparency and not redrawn.
+- Typography: [Sora](https://fonts.google.com/specimen/Sora) (SIL Open Font License 1.1) and [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) (SIL Open Font License 1.1). License texts are included in `assets/fonts/`.
+- Icons: [Simple Icons](https://simpleicons.org/) (CC0 1.0). License text included in `assets/icons/SIMPLE-ICONS-LICENSE.txt`. The LinkedIn glyph is the official LinkedIn "in" mark path (used as a brand/link icon) and the globe icon is a simple inline SVG stroke icon.
+- All SVGs are self-contained (inline fonts + inline PNG data URIs), use CSS/SMIL only (no JS, no foreignObject, no external requests), and include reduced-motion fallbacks.
 
-| Project | What it is |
-|---|---|
-| **[Sovereign AI](https://github.com/saranshnimje/Sovereign-AI)** | Private, on-premise agentic AI workbench for confidential workflows |
-| **[College Work](https://github.com/saranshnimje/College-Work)** | Coursework, practicals, notes and academic code |
-
-</div>
-
-<br>
-
-<div align="center">
-
-### `saransh@github:~$ ./current-project.sh`
-
-</div>
-
-<div align="center">
-
-```text
-┌──────────────────────────────────────────────────────────────────┐
-│ PROJECT: Sovereign AI Workbench                                  │
-├──────────────────────────────────────────────────────────────────┤
-│                                                                  │
-│ MISSION                                                          │
-│ Build a private AI workspace for confidential industrial work.   │
-│                                                                  │
-│ FRONTEND        React + Vite + Tailwind CSS                      │
-│ BACKEND         Python + FastAPI                                 │
-│ AI              Open-weight LLMs + local inference               │
-│ VISION          OCR + vision models                              │
-│ KNOWLEDGE       RAG + Qdrant + local embeddings                  │
-│ DATA            SQLite / PostgreSQL                               │
-│ INFRA           Docker + Linux                                   │
-│                                                                  │
-│ STATUS          ██████████████░░  ACTIVE DEVELOPMENT              │
-│                                                                  │
-└──────────────────────────────────────────────────────────────────┘
-```
-
-</div>
-
-<br>
-
-<div align="center">
-
-### `saransh@github:~$ ./current-focus.sh`
-
-</div>
-
-<div align="center">
-<img src="./assets/cards/focus.svg" width="500" alt="Current focus areas">
-</div>
-
-<br>
-
-<div align="center">
-
-### `saransh@github:~$ ./learning.log`
-
-</div>
-
-```text
-[+] Building AI-powered applications
-[+] Learning agentic workflows and RAG
-[+] Exploring computer vision + OCR
-[+] Improving full-stack engineering
-[+] Working with Linux, Docker and self-hosted services
-[+] Learning cybersecurity through hands-on projects
-```
-
-<br>
-
-<div align="center">
-
-### `saransh@github:~$ connect.sh`
-
-</div>
-
-<div align="center">
-
-```text
-┌──────────────────────────────────────────────────────────┐
-│ ● ● ●   CONNECT                                          │
-├──────────────────────────────────────────────────────────┤
-│ GitHub      → github.com/saranshnimje                    │
-│ LinkedIn    → linkedin.com/in/saranshnimje               │
-│ Portfolio   → saranshnimje.github.io                     │
-│                                                           │
-│ Open to learning, building and collaborating.             │
-└──────────────────────────────────────────────────────────┘
-```
-
-</div>
-
-<br>
-
-<div align="center">
-
-`while(alive) { learn(); build(); experiment(); }`
-
-### `saransh@github:~$ exit`
-
-```text
-connection closed.
-```
-
-</div>
+</details>
